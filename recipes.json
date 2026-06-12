@@ -1,0 +1,29 @@
+[
+  {"meal": "dorucak", "type": "posno", "name_sr": "Palenta na vodi", "name_en": "Polenta (water-based)", "desc_sr": "Palenta kuvana na vodi sa lanenim semenom, uz paradajz salatu.", "desc_en": "Polenta cooked in water with flaxseed, served with tomato salad."},
+  {"meal": "dorucak", "type": "posno", "name_sr": "Posna proja", "name_en": "Lenten cornbread", "desc_sr": "Proja bez jaja i sira, uz mix zelenih salata.", "desc_en": "Cornbread without eggs or cheese, with mixed green salad."},
+  {"meal": "dorucak", "type": "posno", "name_sr": "Humus sa integralnim hlebom", "name_en": "Hummus with whole-grain bread", "desc_sr": "Domaći humus na integralnom hlebu, uz paradajz salatu.", "desc_en": "Homemade hummus on whole-grain bread, with tomato salad."},
+  {"meal": "dorucak", "type": "mrsno", "name_sr": "Omlet sa paprikom", "name_en": "Pepper omelette", "desc_sr": "Omlet od jaja i belanaca sa svežom paprikom, uz integralni hleb i paradajz salatu.", "desc_en": "Egg-white omelette with fresh pepper, whole-grain bread and tomato salad."},
+  {"meal": "dorucak", "type": "mrsno", "name_sr": "Integralni sendvič sa pilećim prsima", "name_en": "Whole-grain chicken breast sandwich", "desc_sr": "Pileća prsa na integralnom hlebu, uz mix zelenih salata.", "desc_en": "Chicken breast on whole-grain bread, with mixed green salad."},
+  {"meal": "dorucak", "type": "mrsno", "name_sr": "Palenta sa jogurtom", "name_en": "Polenta with yogurt", "desc_sr": "Palenta sa nemasnim jogurtom i lanenim semenom.", "desc_en": "Polenta with low-fat yogurt and flaxseed."},
+
+  {"meal": "uzina", "type": "posno", "name_sr": "Jabuke sa bademima", "name_en": "Apples with almonds", "desc_sr": "Sveže jabuke i šaka badema.", "desc_en": "Fresh apples and a handful of almonds."},
+  {"meal": "uzina", "type": "posno", "name_sr": "Voćna salata sa cimetom", "name_en": "Fruit salad with cinnamon", "desc_sr": "Sezonsko voće posuto cimetom.", "desc_en": "Seasonal fruit sprinkled with cinnamon."},
+  {"meal": "uzina", "type": "posno", "name_sr": "Pomorandža i kivi", "name_en": "Orange and kiwi", "desc_sr": "Sveže citrusno voće.", "desc_en": "Fresh citrus fruit."},
+  {"meal": "uzina", "type": "posno", "name_sr": "Borovnice i jabuka", "name_en": "Blueberries and apple", "desc_sr": "Sveže borovnice sa jabukom.", "desc_en": "Fresh blueberries with apple."},
+
+  {"meal": "rucak", "type": "posno", "name_sr": "Kuvani pasulj sa povrćem", "name_en": "Bean stew with vegetables", "desc_sr": "Pasulj sa povrćem bez mesa, uz mix zelenih salata.", "desc_en": "Meat-free bean stew with vegetables, served with mixed green salad."},
+  {"meal": "rucak", "type": "posno", "name_sr": "Rižoto sa povrćem", "name_en": "Vegetable risotto", "desc_sr": "Pirinač sa sezonskim povrćem, uz kupus salatu.", "desc_en": "Rice with seasonal vegetables, served with cabbage salad."},
+  {"meal": "rucak", "type": "posno", "name_sr": "Tikvice punjene pirinčem", "name_en": "Rice-stuffed zucchini", "desc_sr": "Tikvice punjene povrćem i pirinčem, uz mix zelenih salata.", "desc_en": "Zucchini stuffed with vegetables and rice, with mixed green salad."},
+  {"meal": "rucak", "type": "riba", "name_sr": "Pečena riba sa gril povrćem", "name_en": "Baked fish with grilled vegetables", "desc_sr": "Riba iz rerne sa grilovanim tikvicama, uz mix zelenih salata.", "desc_en": "Oven-baked fish with grilled zucchini and mixed green salad."},
+  {"meal": "rucak", "type": "riba", "name_sr": "Riblja čorba", "name_en": "Fish soup", "desc_sr": "Čorba od rečne ribe, uz integralni hleb i mix salatu.", "desc_en": "River fish soup with whole-grain bread and mixed salad."},
+  {"meal": "rucak", "type": "mrsno", "name_sr": "Piletina sa povrćem", "name_en": "Chicken with vegetables", "desc_sr": "Dinstana piletina sa povrćem, uz mix zelenih salata.", "desc_en": "Braised chicken with vegetables and mixed green salad."},
+  {"meal": "rucak", "type": "mrsno", "name_sr": "Mućkalica sa junetinom", "name_en": "Beef mućkalica", "desc_sr": "Juneće meso sa paprikom i lukom, uz mix zelenih salata.", "desc_en": "Beef stewed with peppers and onion, served with mixed green salad."},
+  {"meal": "rucak", "type": "mrsno", "name_sr": "Paprikaš sa graškom i piletinom", "name_en": "Chicken and pea paprikash", "desc_sr": "Paprikaš od piletine i graška, uz paradajz salatu.", "desc_en": "Chicken and pea paprikash with tomato salad."},
+
+  {"meal": "vecera", "type": "posno", "name_sr": "Potaž od povrća", "name_en": "Vegetable potage", "desc_sr": "Krem supa od sezonskog povrća, uz mix zelenih salata.", "desc_en": "Seasonal vegetable cream soup with mixed green salad."},
+  {"meal": "vecera", "type": "posno", "name_sr": "Grilovani šampinjoni", "name_en": "Grilled mushrooms", "desc_sr": "Šampinjoni sa grila, uz mix zelenih salata.", "desc_en": "Grilled mushrooms with mixed green salad."},
+  {"meal": "vecera", "type": "posno", "name_sr": "Paradajz čorba", "name_en": "Tomato soup", "desc_sr": "Lagana čorba od paradajza, uz mix zelenih salata.", "desc_en": "Light tomato soup with mixed green salad."},
+  {"meal": "vecera", "type": "riba", "name_sr": "Salata sa tunom", "name_en": "Tuna salad", "desc_sr": "Tunjevina u salamuri na posteljici od sveže salate.", "desc_en": "Tuna in brine on a bed of fresh salad."},
+  {"meal": "vecera", "type": "mrsno", "name_sr": "Cezar salata", "name_en": "Caesar salad", "desc_sr": "Grilovano pileće belo meso na svežoj salati.", "desc_en": "Grilled chicken breast on fresh salad."},
+  {"meal": "vecera", "type": "mrsno", "name_sr": "Jogurt sa lanenim semenom", "name_en": "Yogurt with flaxseed", "desc_sr": "Jogurt sa lanenim semenom, uz mix zelenih salata.", "desc_en": "Yogurt with flaxseed and mixed green salad."}
+]
